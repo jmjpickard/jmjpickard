@@ -14,6 +14,6 @@
 
 I am a Full Stack Developer living in London.
 
-- 🔭 Currently leading the engineering team at [Hertility Health](https://hertilityhealth.com/).
+- 🔭 Working on the technical team at [Emrys Health](https://emrys.health/).
 
 
